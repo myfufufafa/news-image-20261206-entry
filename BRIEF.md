@@ -265,7 +265,7 @@ visual langsung — semua 30 cerita + 10 label + strip timeline terbaca):
 - [x] Entry memenuhi gate RULES.txt (panjang/format/media) — JPEG 1024x1024, 287.619 byte ≤ 1 MiB; ship-image + one-line copy: kalimat eksplisit tidak ada di edisi ini, tidak ada larangan (lihat §A)
 - [x] main.py 2× byte-identik (sha256: e02ab5a217250be90b5b8a18817f7082703e909c2abc0ce048ae28416e4cd76e — DIJALANKAN + diverifikasi cron 6 Des 01:35 WIB, 2 run identik; gambar juga dibaca visual oleh cron: 10 label blok + timeline + number strip semua ter-render)
 - [x] Revisi via edit (main.py + BRIEF.md direvisi lewat edit setelah tulis pertama)
-- [ ] Kit check lolos (transcripts_present + transcripts_witnessed bila ada; thinking_reproduces ≥30%)
+- [ ] Kit check lolos (transcripts_present + transcripts_witnessed bila ada; thinking_reproduces ≥30%) — DIJALANKAN cron 01:38 WIB: 5 passed, 1 failed (transcripts_present — wajar pre-submit, bundle dibuat saat submit), 15 skipped, 3 at-submission
 - [ ] `git status` bersih, tanpa file kit ter-commit — BELUM DI-COMMIT: git dilarang sementara oleh execution-risk check yang sama; main chat yang commit (anchor kit init sudah tercatat: 68c6f83c5f499f14d9ef029c57beec5c8ca196fd round 34563686)
 - [x] BRIEF.md lengkap (semua seksi A–F terisi)
 - [x] CANDIDATES.md ada
